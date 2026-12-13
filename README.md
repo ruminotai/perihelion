@@ -2,7 +2,7 @@
 
 地球低軌道から土星の環まで、僚機とともに最大205機の艦隊戦を飛ぶ、Windows向けのシングルプレイ3Dゲームです。C++20 と OpenGL 4.5 で実装しています。
 
-[操作ガイド](docs/controls-ja.txt) ・ [ソースの構成とテスト](docs/development.md) ・ [素材とクレジット](NOTICE.txt)
+[操作ガイド](docs/controls-ja.txt) ・ [ソースの構成とテスト](docs/development.md) ・ [MIT License](LICENSE) ・ [素材とクレジット](NOTICE.txt)
 
 ## 最初の出撃
 
@@ -15,7 +15,7 @@
 .\build\release\Perihelion.exe
 ```
 
-初回のビルドで GLFW、GLM、miniaudio を公式配布元から取得し、[固定した SHA-256](tools/dependencies.cmd) と照合します。以降は `build/cache` を再利用できます。プレイ中はネット接続不要です。実行ファイルと一緒に `data`、`licenses`、`NOTICE.txt` を残してください。
+初回のビルドで GLFW、GLM、miniaudio を公式配布元から取得し、[固定した SHA-256](tools/dependencies.cmd) と照合します。以降は `build/cache` を再利用できます。プレイ中はネット接続不要です。実行ファイルと一緒に `data`、`LICENSE`、`licenses`、`NOTICE.txt` を残してください。
 
 タイトル画面で **Enter を2回** 押すと、標準機 KESTREL で地球戦が始まります。Space 長押しで目標を追尾し、左クリックで射撃します。Q で回避、Shift でブースト、C で視点を切り替えます。
 
@@ -43,8 +43,10 @@ Get-Content .\build\dev\game.log -Tail 3
 
 開発ビルドの出力先は `build/dev`、配布ビルドの出力先は `build/release` です。各ビルドのプレイ記録、画面キャプチャ、テスト結果は `build` 以下に保存されます。[開発ガイド](docs/development.md) に個別の動作検証、映像の収録、素材の生成方法をまとめています。
 
-## クレジット
+## ライセンスとクレジット
+
+PERIHELION のオリジナルコードは [MIT License](LICENSE) で公開しています。著作権表示とライセンス本文を添えて利用・改変・再配布できます。
 
 惑星と星空は [Solar System Scope](https://www.solarsystemscope.com/textures/) の [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 素材を使用しています。音楽と効果音は Stable Audio 3 で生成し、ゲーム用に編集しました。Powered by Stability AI.
 
-各素材と外部ライブラリの著作権表示および利用条件は [NOTICE.txt](NOTICE.txt) と [licenses](licenses/) を参照してください。
+外部ライブラリ、フォント、惑星や星空のテクスチャにはそれぞれのライセンスが適用されます。素材の出典、著作権表示および利用条件は [NOTICE.txt](NOTICE.txt) と [licenses](licenses/) を参照してください。

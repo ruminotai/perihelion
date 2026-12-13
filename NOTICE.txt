@@ -1,4 +1,9 @@
 PERIHELION   /   近日点
+Copyright (c) 2026 ruminotai
+
+Original game code is licensed under the MIT License. See LICENSE.
+Third-party components retain their respective licenses and notices.
+
 Credits and third-party notices
 
 The spacecraft, stations, interface, panel maps, effects, game systems and shot choreography were developed for this project. No footage, models, music or logos from the reference games or posts are bundled.

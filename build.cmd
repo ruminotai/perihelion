@@ -27,6 +27,7 @@ link /NOLOGO "%obj%\main.obj" "%obj%\flight.res" "%obj%\gl.obj" "%obj%\media.obj
 
 copy /y "data\*.*" "%out%\data\" >nul || exit /b 1
 copy /y "licenses\*.*" "%out%\licenses\" >nul || exit /b 1
+copy /y "LICENSE" "%out%\" >nul || exit /b 1
 copy /y "NOTICE.txt" "%out%\" >nul || exit /b 1
 copy /y "docs\controls-ja.txt" "%out%\" >nul || exit /b 1
 echo Ready: %out%\Perihelion.exe
