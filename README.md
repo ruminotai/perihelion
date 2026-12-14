@@ -1,3 +1,5 @@
+[スマホ対応Webアプリ](https://github30.github.io/neon-perihelion/)
+
 # PERIHELION　近日点
 
 地球低軌道から土星の環まで、僚機とともに最大205機の艦隊戦を飛ぶ、Windows向けのシングルプレイ3Dゲームです。C++20 と OpenGL 4.5 で実装しています。
